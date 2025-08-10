@@ -1,0 +1,49 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: black;
+    color: rgb(0, 251, 255);
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    display :flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    font-weight: bolder;
+}
+
+.quote-box {
+    background-color: #0101aadb;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 5px 5px 70px rgb(255, 0, 212);
+}
+button {
+    background-color: rgb(0, 26, 255);
+    border: none;
+    border-radius: 5px;
+    color: rgb(255, 0, 230);
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    box-shadow: 2px 2px 10px rgb(0, 255, 217);
+    font-weight: bolder;
+}
+button:hover {
+    background-color: rgb(255, 0, 247);
+    color: rgba(0, 0, 255);
+    box-shadow: 2px 2px 15px rgb(0, 255, 255);
+    font-weight: bolder;
+}
+.quote-text {
+    font-size: 24px;
+    margin-bottom: 10px;
+    font-weight: bolder;
+}
+.quote-author {
+    font-size: 20px;
+    color: rgb(0, 255, 170);
+    font-weight: bolder;
+}
